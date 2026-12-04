@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mister Designer"
+  short_description: "Research-backed UI/UX design, audits and frontend implementation"
+  default_prompt: "Use Mister Designer to retrieve the current GitHub guidance and review or improve my interface."
