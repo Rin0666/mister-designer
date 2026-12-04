@@ -46,6 +46,7 @@ Before implementing a new design or redesign, produce a brief (DESIGN_BRIEF.md i
 5. Concrete headline/copy, meaningful sections/cards, genuine evidence only.
 6. Mobile/desktop behavior, accessibility and applicable interaction states (including 404 and real errors).
 7. Acceptance criteria, testing plan and any explicit exceptions to the house rules.
+8. UX decision record from [ux-principles.md](ux-principles.md): applicable concept IDs, user need, concrete design decision, expected benefit as a hypothesis, and verification method. Note conflicts and scope exclusions.
 
 Do not turn the brief into an unnecessary approval gate; if the request authorizes implementation, proceed after documenting the brief unless approval was requested.
 

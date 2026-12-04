@@ -1,5 +1,7 @@
 # UX research and interaction principles
 
+Use [ux-principles.md](ux-principles.md) as the required operational framework for the 20 owner-requested concepts. The following complements that framework with research and validation methods.
+
 ## Evidence discipline
 Define a user task and success criterion before making aesthetic changes. Use actual interviews, task recordings, support tickets or analytics when provided. For competitor review, compare equivalent tasks and document observed differences rather than guessing their results. Separate facts from interpretations and experiments.
 

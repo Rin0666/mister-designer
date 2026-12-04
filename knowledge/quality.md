@@ -22,6 +22,9 @@ For each criterion assign a 0–5 anchor: 0 absent/broken, 1 severe, 2 substanti
 ## Mandatory house-rule gate
 Read [ui-tricks.md](ui-tricks.md) for all UI tasks. Require its design brief (or audit scope statement) and check every applicable V/C/S rule. Mark each pass, fail, not applicable with reason, or not verified with reason. For implementation fix in-scope violations, retest, and report any explicit project exceptions. A high aesthetic score never overrides unresolved failures; distinguish house style from accessibility/security requirements. Verify actual loading, error/retry and not-found routes where applicable. Do not claim production-ready status with relevant checks unverified.
 
+## UX-principle review gate
+Read [ux-principles.md](ux-principles.md) for every UI task. Confirm that the brief or audit identifies applicable principle IDs and ties them to concrete user needs, design choices and verification. Review relevant choices as implemented/observed, failed, not verified, or not applicable with a reason. A design inspection is not evidence of an actual cognitive or behavioral effect. Test realistic task completion, recovery, discoverability and comprehension where possible. Preserve the mandatory house-rule gate; do not introduce deceptive progress, coercive defaults, artificial urgency, unnecessary complexity, or hidden essential controls to satisfy a principle.
+
 ## Acceptance checks
 - Primary task succeeds and existing features remain intact.
 - Real labels, feedback and recoverable error states; no deceptive or dead controls.

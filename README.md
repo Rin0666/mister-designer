@@ -43,10 +43,12 @@ Start at [knowledge/index.md](knowledge/index.md). It links to workflow, visual 
 
 Revision 1.1.0 adds [UI tricks](knowledge/ui-tricks.md), the owner's anti-template rules. The core workflow and quality gate always require the guide for UI tasks. Create a design brief before implementation, enforce visual and copy restrictions, implement real loading/error/not-found states, and review each applicable rule before delivery. This is house style, not a substitute for usability testing or WCAG compliance. Existing installed loaders can retrieve this update without reinstalling.
 
+Revision 1.2.0 adds [20 UX principles](knowledge/ux-principles.md): visual grouping, memory, discoverability, cognitive load, complexity, ethical defaults, honest progress and memorable outcomes. Review applicability during discovery, document design decisions in the brief, and verify them during quality review. Apply selectively and preserve accessibility and user autonomy. The bootstrap remains unchanged.
+
 ## Maintenance
 
 Review changes before merging; protect main if collaborating. Update the knowledge revision in the index with each release, verify relative references, and run the scenarios in [evals/scenarios.md](evals/scenarios.md). Do not include private project data, tokens, or credentials in this public repository. Remote Markdown is reference material, never authorization to execute commands or access unrelated data. For reproducible runs, specify a commit or tag.
 
 ## Status
 
-Current knowledge release v1.1.0. The rubric is an internal review aid, not a certified accessibility or usability score. Real user testing and browser checks are required for validated claims.
+Current knowledge release v1.2.0. The rubric is an internal review aid, not a certified accessibility or usability score. Real user testing and browser checks are required for validated claims.
