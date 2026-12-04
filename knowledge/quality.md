@@ -19,6 +19,9 @@ This internal heuristic rubric is an opinionated decision aid, not research-vali
 
 For each criterion assign a 0–5 anchor: 0 absent/broken, 1 severe, 2 substantial gaps, 3 functional with notable gaps, 4 strong with minor gaps, 5 strong with supporting evidence. Multiply by max points / 5. Mark unknown if evidence is insufficient; show assessed weight and subtotal separately rather than treating unknown as zero or passing. Only report a full score out of 100 if all dimensions have evidence. Target 90 for a full review, never a claimed objective guarantee. P0/P1 and known accessibility failures override a high score; do not approve release with unresolved critical issues. Note subjective judgment separately.
 
+## Mandatory house-rule gate
+Read [ui-tricks.md](ui-tricks.md) for all UI tasks. Require its design brief (or audit scope statement) and check every applicable V/C/S rule. Mark each pass, fail, not applicable with reason, or not verified with reason. For implementation fix in-scope violations, retest, and report any explicit project exceptions. A high aesthetic score never overrides unresolved failures; distinguish house style from accessibility/security requirements. Verify actual loading, error/retry and not-found routes where applicable. Do not claim production-ready status with relevant checks unverified.
+
 ## Acceptance checks
 - Primary task succeeds and existing features remain intact.
 - Real labels, feedback and recoverable error states; no deceptive or dead controls.
